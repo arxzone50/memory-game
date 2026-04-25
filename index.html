@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, user-scalable=no"
+    />
+    <title>Memory Game Pro | Test Your Brain</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div id="startScreen" class="overlay">
+      <div class="glass box start-box">
+        <h1>🧠 Memory Game</h1>
+        <p>Match the pairs, beat the clock, challenge your mind!</p>
+        <div class="difficulty-selector">
+          <label>Select Difficulty:</label>
+          <select id="difficultyStart" class="custom-select">
+            <option value="easy">Easy (4x4)</option>
+            <option value="medium">Medium (5x4)</option>
+            <option value="hard">Hard (5x6)</option>
+          </select>
+        </div>
+        <button id="startBtn" class="btn-primary">Start Game</button>
+      </div>
+    </div>
+
+    <div class="top-bar glass">
+      <h2>🧠 Memory Game</h2>
+      <div class="controls">
+        <select id="difficulty" class="glass-select">
+          <option value="easy">Easy</option>
+          <option value="medium">Medium</option>
+          <option value="hard">Hard</option>
+        </select>
+        <button id="restartBtn" class="btn-icon">Restart</button>
+        <button id="pauseBtn" class="btn-icon">Pause</button>
+      </div>
+    </div>
+
+    <div class="stats-panel glass">
+      <div class="stat">
+        <span id="moves">Moves: 0</span>
+      </div>
+      <div class="stat">
+        <span id="timer">Time: 0s</span>
+      </div>
+      <div class="stat">
+        <span id="scoreDisplay">Score: 0</span>
+      </div>
+    </div>
+
+    <div id="board" class="board"></div>
+
+    <div id="popup" class="overlay hidden">
+      <div class="glass box win-box">
+        <h2 class="final-score">VICTORY!</h2>
+        <p id="scoreText" class="victory-stats"></p>
+        <div class="win-actions">
+          <button id="playAgainBtn" class="btn-primary">Play Again</button>
+          <button id="closePopupBtn" class="btn-danger">Close</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="pauseOverlay" class="overlay hidden">
+      <div class="glass box pause-box">
+        <h2>Game Paused</h2>
+        <p>Come back anytime!</p>
+        <button id="resumePauseBtn" class="btn-primary">Resume</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
